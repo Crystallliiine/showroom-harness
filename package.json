@@ -1,6 +1,6 @@
 {
   "name": "showroom-harness",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "SHOWROOM: Biomimetic multi-agent creative writing harness — zero-dependency deterministic guardrails, Agent-Native Tool-in-the-Loop Step 3 planning, sanitized Dual-Regime prompts, and Danmaku Reader v3.",
   "type": "module",
   "license": "MIT",

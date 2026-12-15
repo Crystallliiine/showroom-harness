@@ -20,7 +20,7 @@ Self-contained progressive System-1 cold-reader harness for evaluating real-time
 ## Quick Commands
 
 ```bash
-# Run all 10 automated regression tests (0 API cost, works offline without external corpora)
+# Run all 21 automated regression tests (0 API cost, works offline without external corpora)
 node --test tests/danmaku_v3.test.mjs
 
 # Optional: run tests against real local corpora directory

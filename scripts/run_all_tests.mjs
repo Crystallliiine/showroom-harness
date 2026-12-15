@@ -29,7 +29,7 @@ const suites = [
       '--target-cjk', '2000'
     ]
   },
-  { name: 'danmaku-reader/tests/danmaku_v3.test.mjs (10 regression tests)', args: ['--test', 'packages/danmaku-reader/tests/danmaku_v3.test.mjs'] }
+  { name: 'danmaku-reader/tests/danmaku_v3.test.mjs (21 regression tests)', args: ['--test', 'packages/danmaku-reader/tests/danmaku_v3.test.mjs'] }
 ];
 
 let failed = 0;

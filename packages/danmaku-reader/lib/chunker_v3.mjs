@@ -173,7 +173,7 @@ export function isMatchCutDashStart(nextUnit) {
   if (!nextUnit || nextUnit.isSceneAnchor) return false;
   const t = String(nextUnit.text || '').trim();
   // Match-cut / continuation em-dash opening (e.g. "——尾椎骨墩在了水泥地上。"), NOT quoted dialogue (e.g. "——“你好”")
-  return /^(?:——|—)(?!\s*[“"「『])/.test(t);
+  return /^—{1,2}(?!—|\s*[“"「『])/.test(t);
 }
 
 export const CHUNKER_PRESETS_V3 = {
