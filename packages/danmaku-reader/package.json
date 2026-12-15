@@ -1,0 +1,17 @@
+{
+  "name": "@showroom/danmaku-reader",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Self-contained Danmaku Reader v3 (event-unit viewport, zero-attitude-caricature CN/JP seats, 7/7 anti-leakage gate, native zero-dep .docx + GB18030/UTF-8 + lazy PDF ingestion, ephemeral primacy/mem probes).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/danmaku_v3.test.mjs",
+    "prepare-stream": "node cli_prepare_v3.mjs"
+  },
+  "optionalDependencies": {
+    "unpdf": "^1.4.0"
+  }
+}

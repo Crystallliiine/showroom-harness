@@ -1,0 +1,25 @@
+{
+  "name": "showroom-harness",
+  "version": "0.1.0",
+  "description": "SHOWROOM: Biomimetic multi-agent creative writing harness — zero-dependency deterministic guardrails, Agent-Native Tool-in-the-Loop Step 3 planning, sanitized Dual-Regime prompts, and Danmaku Reader v3.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node scripts/run_all_tests.mjs",
+    "audit:clean": "node scripts/audit_public_hygiene.mjs",
+    "verify:corpora": "node scripts/verify_corpora_manifest.mjs",
+    "check:all": "node scripts/run_all_tests.mjs && node scripts/audit_public_hygiene.mjs"
+  },
+  "keywords": [
+    "llm",
+    "creative-writing",
+    "multi-agent",
+    "nlp",
+    "guardrails",
+    "evaluation",
+    "danmaku-reader"
+  ]
+}

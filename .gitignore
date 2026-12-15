@@ -1,0 +1,28 @@
+# Dependencies & runtime caches
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Credentials & local secrets (NEVER commit)
+_secrets/
+*.key
+*.pem
+.env
+.env.*
+*api_key*
+*custom_claude*
+*custom_grok*
+
+# Local copyrighted or private corpora & author drafts (NEVER commit)
+corpora/screenplays/
+corpora/private/
+drafts/
+_local_sandbox/
+_archive/
+
+# Release archives & temporary build output
+*.zip
+*.tar.gz
+reports_local/
+tmp/

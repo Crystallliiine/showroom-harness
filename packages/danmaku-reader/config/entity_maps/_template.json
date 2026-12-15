@@ -1,0 +1,12 @@
+{
+  "id": "template_anon_v1",
+  "sourceWork": "<原作品名>",
+  "notes": "Longest-first single-pass deterministic anonymizer template. Put multi-char phrases before shorter substrings to avoid partial collisions.",
+  "replacements": [
+    { "from": "<原人名/专名>", "to": "<替身名>", "note": "optional explanation" }
+  ],
+  "forbiddenResiduals": [
+    "<原作品名>",
+    "<原核心专名>"
+  ]
+}

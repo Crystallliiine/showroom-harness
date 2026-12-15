@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "coreRefs": [
+    "docs/ARCHITECTURE.md",
+    "packages/prompts/prompts_track_a_drama.md"
+  ],
+  "golden": {
+    "path": "examples/golden_sample.md",
+    "startLine": 1,
+    "lineCount": 30
+  },
+  "maxChars": 10000,
+  "anchorMaxChars": 150,
+  "blacklist": [
+    "愣住了",
+    "平心而论",
+    "踩下刹车",
+    "触发警报",
+    "完美勾勒",
+    "触发了警报"
+  ],
+  "quotas": {
+    "setupDialogueLines": 8,
+    "setupChars": 400,
+    "dialogueWithoutBeat": 12,
+    "slowDialogueWithoutBeat": 4,
+    "dialogueRatio": 0.8,
+    "ratioMinContentLines": 20,
+    "maxDialogueLineChars": 120
+  },
+  "beatKinds": [
+    "space",
+    "object",
+    "information",
+    "choice",
+    "relationship"
+  ],
+  "states": {
+    "SETUP": {
+      "next": ["ENGAGE", "HOLD"],
+      "gate": "Align plot skeleton, underwater character motivation, and targeted fact lookup before drafting."
+    },
+    "ENGAGE": {
+      "next": ["TURN", "HOLD"],
+      "gate": "Variable tempo drafting: fast dialogue banter with zero-filler cuts vs. concrete physical beats; expand props/attire strictly on active interaction."
+    },
+    "TURN": {
+      "next": ["EXIT", "HOLD"],
+      "gate": "High-intensity physical or emotional turn: foreground concrete action-reaction chains, spatial shifts, and irreversible choices."
+    },
+    "EXIT": {
+      "next": [],
+      "gate": "Two-pass read-only cutting (Step 5) + localized read-aloud acoustics pass (Step 6A), validated by deterministic lock and range checks."
+    },
+    "HOLD": {
+      "next": [],
+      "gate": "Stop and escalate to the Showrunner when authorization is missing or factual contradictions are detected."
+    }
+  },
+  "rules": [
+    "Keep deterministic invariants (verbatim dialogue locks, SHA-256 non-target range protection, slot tag balance) inside zero-dependency CLI code rather than LLM prompts.",
+    "Never copy director jargon, psychology-essay explanations, or parenthetical editorial notes into narrative prose.",
+    "Expand attire, props, and space strictly when characters physically interact with them; avoid static opening appearance inventories.",
+    "Replace unmotivated precise measurements (half-second, forty-five degrees, one millimeter) with lived sensory pacing.",
+    "Never insert machine state-tracking HTML comments into final reader prose; keep unit_pipeline.mjs strictly for baseline locks and validation."
+  ]
+}

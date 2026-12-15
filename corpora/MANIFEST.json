@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15",
+  "description": "Verifiable SHA-256 manifest of 26 non-NSFW reference corpora used for SHOWROOM benchmark calibration and Danmaku Reader evaluation. Raw commercial texts are intentionally excluded from the public Git repository to respect copyright; evaluators may extract the separate course corpus bundle into corpora/screenplays/ and verify with `npm run verify:corpora`.",
+  "excludedPolicy": "All private creative drafts and mature/NSFW reference texts are permanently excluded from both this manifest and all release bundles.",
+  "totalFiles": 26,
+  "totalBytes": 16569944,
+  "totalMB": 15.8,
+  "files": [
+    {
+      "filename": "[1999-2]《带上她的眼晴》.txt",
+      "bytes": 25709,
+      "ext": ".txt",
+      "category": "cn_scifi_short_story",
+      "sha256": "92af48069908464c3f0fbe6d8e18d96e252959f1ecf16510669b675a477cf01a"
+    },
+    {
+      "filename": "[2000-1]《地火》.txt",
+      "bytes": 70389,
+      "ext": ".txt",
+      "category": "cn_scifi_short_story",
+      "sha256": "9e810bc1686ce17162340791d8d89932a2f0ab1e8a654ef3c2f3ad646fca5ef5"
+    },
+    {
+      "filename": "《诡秘之主》（精校版全本）作者：爱潜水的乌贼.txt",
+      "bytes": 9587033,
+      "ext": ".txt",
+      "category": "cn_webnovel_benchmark",
+      "sha256": "97a9261c256bec7a9cc2a725c748f31586fac3cdc6cf4d727c48265a545e1da2"
+    },
+    {
+      "filename": "爱的成人式.txt",
+      "bytes": 24052,
+      "ext": ".txt",
+      "category": "jp_mystery_novel",
+      "sha256": "e0e6ed4079c1fc2eb8a5f8265d1edf2bcf1232216c381af767e07dd79b8a9729"
+    },
+    {
+      "filename": "爱的成人式02.txt",
+      "bytes": 30513,
+      "ext": ".txt",
+      "category": "jp_mystery_novel",
+      "sha256": "6cb038d25132a9a072da4a7af436b9b1d99a5ab2364728442daeebc3ff93de44"
+    },
+    {
+      "filename": "爱的成人式03.txt",
+      "bytes": 23560,
+      "ext": ".txt",
+      "category": "jp_mystery_novel",
+      "sha256": "bf6a180fca87f01fe9a8869b92c076140476aec34363b19a45d5350690e0c472"
+    },
+    {
+      "filename": "爱的成人式04.txt",
+      "bytes": 34252,
+      "ext": ".txt",
+      "category": "jp_mystery_novel",
+      "sha256": "30edaaaddc4179e33101168b73187d7988a1c0879ac018541416c793ec278a3e"
+    },
+    {
+      "filename": "爱的成人式05.txt",
+      "bytes": 29044,
+      "ext": ".txt",
+      "category": "jp_mystery_novel",
+      "sha256": "64f5315be32e8503b54f0a046bd40bd8070c0fd818e2b942b313e0c2202ddbf6"
+    },
+    {
+      "filename": "克拉拉与太阳.pdf",
+      "bytes": 1541252,
+      "ext": ".pdf",
+      "category": "literary_novel_pdf",
+      "sha256": "54b866b8cb52e2e3f3627168f49f04e5cbc7b52d9844f42fe3396c948eda442a"
+    },
+    {
+      "filename": "每周次-001.txt",
+      "bytes": 19250,
+      "ext": ".txt",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "e18073e1d5406210df932aea00f9739594fdffdf9dcebac89ea30f76507c93dc"
+    },
+    {
+      "filename": "每周次-002.txt",
+      "bytes": 30606,
+      "ext": ".txt",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "b90ed4f6c22a16d9a65bd4b41e5c67f0d0ea1c180e77c509c01cf6b8f361c266"
+    },
+    {
+      "filename": "每周次-003.txt",
+      "bytes": 34728,
+      "ext": ".txt",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "2a213bb4fa1868dc6ac2217a27b0e318ae985c62a439b736721aa57d18d59943"
+    },
+    {
+      "filename": "每周次-004.txt",
+      "bytes": 37812,
+      "ext": ".txt",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "5e198b001ff33341e00283acb8095bf111daf6744e7a657e75a57a530c65a589"
+    },
+    {
+      "filename": "每周一次买下同班同学_代表切片与笔法比对.md",
+      "bytes": 36612,
+      "ext": ".md",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "053771a0cb7a9a5a8089ad5353eb4c7a11673a722cc2a61e292c113c11fa1aa7"
+    },
+    {
+      "filename": "每周一次买下同班同学_社区公认神回全文精译_可直接阅读版.md",
+      "bytes": 50355,
+      "ext": ".md",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "7598360dcc0dd340667d422a2e3b056a3546dffb6da56cd4bf682f5e1a0ec78e"
+    },
+    {
+      "filename": "每周一次买下同班同学_中日社区真实长评与爆火原因汇编.md",
+      "bytes": 42804,
+      "ext": ".md",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "1962bd1ebc9b10ef369e03623295f03c364a854aaa7f42fb310b1e8798ce7e6f"
+    },
+    {
+      "filename": "每周一次买下同班同学_カクヨム日文原稿抓取合集.txt",
+      "bytes": 197394,
+      "ext": ".txt",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "739df64c3bc05017939984e6a63d49f049eaa15644885cea55987002d3a9d8df"
+    },
+    {
+      "filename": "明日女友_第4章萌与优爱_日文原台词与分卷实录抓取合集.txt",
+      "bytes": 130076,
+      "ext": ".txt",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "726fd473cb332a0583f9985a38123b70cff5c9eb0ab9187a7ed3cb1ac4d4b12d"
+    },
+    {
+      "filename": "明日女友_第4章萌与优爱_中华粥店与女女对手戏拉片.txt",
+      "bytes": 10020,
+      "ext": ".txt",
+      "category": "jp_ln_or_drama_reference",
+      "sha256": "cc5b2e78228d0bc1c343a07884f3a0175dcdf0eab982c67eef81160d8e009408"
+    },
+    {
+      "filename": "羊脂球.txt",
+      "bytes": 85050,
+      "ext": ".txt",
+      "category": "classic_literary_short_story",
+      "sha256": "4455953f823753f6bb15921906b128d4bd4b46c4b9fa54d91d1f74191292af5a"
+    },
+    {
+      "filename": "Fight Club.pdf",
+      "bytes": 219738,
+      "ext": ".pdf",
+      "category": "screenplay_pdf",
+      "sha256": "43afa852d5aef2deac03f64becc859f039d7c59cd7bee58513d4e187bef154b9"
+    },
+    {
+      "filename": "Ladybird.pdf",
+      "bytes": 489164,
+      "ext": ".pdf",
+      "category": "screenplay_pdf",
+      "sha256": "d0d0f442e9fb916d9bbcdf60109b25e41ddd2abcb3f54269f490eddb8658030a"
+    },
+    {
+      "filename": "Pulp Fiction.pdf",
+      "bytes": 525086,
+      "ext": ".pdf",
+      "category": "screenplay_pdf",
+      "sha256": "10196d5d52b818c53738b9f055dda74d2307c3ef618bc31972929a1a097c9a6b"
+    },
+    {
+      "filename": "The Shawshank Redemption.pdf",
+      "bytes": 185611,
+      "ext": ".pdf",
+      "category": "screenplay_pdf",
+      "sha256": "afc668be0aec303497745ffa06111a2afd74c2ef444dd8811bf7d888963ec9e1"
+    },
+    {
+      "filename": "The Social Network.pdf",
+      "bytes": 591110,
+      "ext": ".pdf",
+      "category": "screenplay_pdf",
+      "sha256": "90b06df85013bf0d215bc7038e48d3af4a5ecde344b0407d4d0c81f2652baefe"
+    },
+    {
+      "filename": "The Thing.pdf",
+      "bytes": 2518724,
+      "ext": ".pdf",
+      "category": "screenplay_pdf",
+      "sha256": "3468a103b706d23ebbb2d68991e5c7595e33db9da919665db6783a58309e4dc7"
+    }
+  ]
+}
